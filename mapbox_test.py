@@ -528,8 +528,8 @@ MAP_STYLES = {
 TORONTO_GEOJSON_URL = "https://raw.githubusercontent.com/jasonicarter/toronto-geojson/master/toronto_crs84.geojson"
 
 # ---- STATIC GTFS (for plotting routes) ----
-GTFS_FOLDER = r"C:\Users\Ehsan\TTC_Live\SurfaceGTFS"  # <-- CHANGE THIS
-
+# GTFS_FOLDER = r"C:\Users\Ehsan\TTC_Live\SurfaceGTFS"  # <-- CHANGE THIS
+GTFS_FOLDER = r"SurfaceGTFS"  # <-- for deploy
 @st.cache_data(ttl=24*3600, show_spinner=False)
 def load_static_gtfs(gtfs_folder: str):
     gtfs_path = Path(gtfs_folder)
